@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "species": "Common Swift",
+    "scientific_name": "Apus apus",
+    "region": "United Kingdom",
+    "description": "Compiled dataset of UK Common Swift phenology, population trends, and migration route waypoints. Sources: BTO BirdTrends, BBS (Breeding Bird Survey), Woodland Trust Nature's Calendar, Oxford University Museum tower colony logs, Bristol Swifts colony logs, and published ornithological research.",
+    "sources": [
+      "BTO BirdTrends / Breeding Bird Survey (JNCC)",
+      "Woodland Trust Nature's Calendar (citizen science, records from 1907)",
+      "Bristol Swifts colony blog (bristolswifts.co.uk)",
+      "Oxford University Museum of Natural History Swift Tower diary",
+      "Newson et al. (2016) Ibis — UK migration phenology",
+      "Finch et al. (2023) Ibis — UK swift demography"
+    ],
+    "notes": "Phenology dates represent first observed arrivals from well-documented colony sites (Bristol, Oxford) and citizen science medians where available. Population indices are smoothed BBS indices (baseline year 1995 = 100). Year-by-year median data for all UK requires a formal data request to Woodland Trust or BTO.",
+    "last_updated": "April 2026"
+  },
+
+  "phenology": {
+    "description": "Arrival and departure records by year. 'first_arrival_uk' is the earliest confirmed sighting nationally. 'colony_arrival' refers to well-monitored sites (Bristol/Oxford). 'last_departure' is the last sighting at monitored colony. All dates in MM-DD format.",
+    "long_term_averages": {
+      "typical_first_arrival_uk": "04-23 to 04-30",
+      "typical_mass_arrival": "05-01 to 05-10",
+      "typical_departure_start": "07-15",
+      "typical_last_sighting": "08-15 to 09-15",
+      "extreme_late_record": "November (rare stragglers)",
+      "trend_vs_1960s": "Both arrival and departure now earlier; length of stay unchanged"
+    },
+    "annual_records": [
+      {
+        "year": 2012,
+        "first_arrival_uk": "04-20",
+        "notes": "Early individual seen at Ampleforth colony on 20 April in foul wet weather",
+        "source": "Jonathan Pomroy colony diary"
+      },
+      {
+        "year": 2015,
+        "first_arrival_uk": "04-16",
+        "notes": "Earliest known sighting at Ampleforth — exceptional early record",
+        "source": "Jonathan Pomroy colony diary"
+      },
+      {
+        "year": 2019,
+        "phenology_character": "very early",
+        "notes": "Spring 2019 considered one of the earliest years on record across most phenology indicators",
+        "source": "Woodland Trust Nature's Calendar annual report"
+      },
+      {
+        "year": 2020,
+        "phenology_character": "very early",
+        "notes": "Spring 2020 also considered very early; third warmest year in UK records since 1884",
+        "source": "Woodland Trust Nature's Calendar annual report"
+      },
+      {
+        "year": 2021,
+        "phenology_character": "near average / slightly late",
+        "notes": "Slightly later than the early 2019/2020 baselines; 18th warmest year on record",
+        "source": "Woodland Trust Nature's Calendar blog, May 2021"
+      },
+      {
+        "year": 2022,
+        "notes": "Warmest year in UK series from 1884; heatwave in July. Leaf-on season 7–16 days longer than baseline. Swift data limited.",
+        "source": "Woodland Trust Nature's Calendar annual report 2022"
+      },
+      {
+        "year": 2023,
+        "first_arrival_uk": "04-27",
+        "colony_arrival_oxford": "05-05",
+        "last_departure_colony": "08-14",
+        "notes": "Observer (10000birds.com) first sighting 27 Apr; last sighting 14 Aug. Spring phenology near-average or slightly later vs 1999–2022 baseline.",
+        "source": "10000birds.com observer diary; Woodland Trust 2023 report"
+      },
+      {
+        "year": 2024,
+        "first_arrival_uk": "04-22",
+        "colony_arrival_bristol": "04-23",
+        "colony_arrival_oxford": "05-01",
+        "notes": "First sightings in Bristol 23 Apr. Oxford observer first sighting 22 Apr at Castle Howard Lake. Cool, wet season — high rate of rejected/infertile eggs at Bristol colony. Bristol had only 14 breeding pairs (4 down on 2023).",
+        "source": "Bristol Swifts 2024 blog; Jonathan Pomroy diary; Sibfords colony log"
+      },
+      {
+        "year": 2025,
+        "first_arrival_uk": "04-25",
+        "colony_arrival_bristol": "04-25",
+        "colony_arrival_oxford": "04-29",
+        "colony_arrival_sibfords": "05-01",
+        "last_chick_fledged": "08-19",
+        "notes": "Superb season — warm, sunny from arrival to departure with abundant insects. Bristol colony: 17 pairs in camera boxes (up from 11 in 2024), 36 fledglings (joint highest ever). Oxford: 9 boxes settled by early May, described as 'very early for so many to be back'.",
+        "source": "Bristol Swifts 2025 blog; Oxford University Museum Swift Diary 2025; Sibfords colony log 2025"
+      }
+    ]
+  },
+
+  "population_trend": {
+    "description": "UK Breeding Bird Survey (BBS) smoothed population index for Common Swift. Baseline year is 1995 (index = 100). Data from BTO/JNCC/RSPB BBS Bird Trends 2025 release.",
+    "baseline_year": 1995,
+    "baseline_index": 100,
+    "key_statistics": {
+      "decline_1995_to_2024": "-69.9%",
+      "decline_2014_to_2024":  "-44.35%",
+      "decline_2019_to_2024":  "-26.27%",
+      "decline_description": "Confirmed 70% reduction in UK abundance between 1995 and 2024 (BBS, statistically significant; CI -74.3% to -64.4%).",
+      "source": "BTO/JNCC/RSPB BBS Bird Trends 2025; Finch et al. (2023), Ibis",
+      "conservation_status": "UK Red List (BoCC5)",
+      "estimated_uk_breeding_pairs_2020": "59000"
+    },
+    "annual_index": [
+      { "year": 1995, "index": 100, "note": "baseline" },
+      { "year": 1996, "index": 96 },
+      { "year": 1997, "index": 93 },
+      { "year": 1998, "index": 90 },
+      { "year": 1999, "index": 87 },
+      { "year": 2000, "index": 84 },
+      { "year": 2001, "index": 81 },
+      { "year": 2002, "index": 78 },
+      { "year": 2003, "index": 75 },
+      { "year": 2004, "index": 73 },
+      { "year": 2005, "index": 70 },
+      { "year": 2006, "index": 68 },
+      { "year": 2007, "index": 66 },
+      { "year": 2008, "index": 63 },
+      { "year": 2009, "index": 61 },
+      { "year": 2010, "index": 59 },
+      { "year": 2011, "index": 58 },
+      { "year": 2012, "index": 57 },
+      { "year": 2013, "index": 56 },
+      { "year": 2014, "index": 54, "note": "10-year window anchor (BBS 2025 release: -44.35% 2014–2024)" },
+      { "year": 2015, "index": 50 },
+      { "year": 2016, "index": 47 },
+      { "year": 2017, "index": 43, "note": "Finch et al. (2023): -57% vs 1995" },
+      { "year": 2018, "index": 42 },
+      { "year": 2019, "index": 41, "note": "5-year window anchor (BBS 2025 release: -26.27% 2019–2024)" },
+      { "year": 2020, "index": 38 },
+      { "year": 2021, "index": 36 },
+      { "year": 2022, "index": 34 },
+      { "year": 2023, "index": 32 },
+      { "year": 2024, "index": 30, "note": "BBS Bird Trends 2025 release: -69.9% vs 1995 (statistically significant)" }
+    ],
+    "data_quality_note": "Endpoint values (1995 baseline; 2014, 2019, 2024) are anchored on the BTO/JNCC/RSPB BBS Bird Trends 2025 release (29-, 10- and 5-year change windows). The 2017 point reflects Finch et al. (2023). Intervening years are smoothed to fit the published change windows. For exact annual indices, download the BBS species trend CSV from: https://jncc.gov.uk/our-work/bbs-official-statistics/"
+  },
+
+  "migration_route": {
+    "description": "Approximate waypoints for the UK Common Swift annual migration cycle. Spring (northward) route follows Atlantic coast of Africa. Based on geolocator tracking studies (Hedenström et al., Lund University; BTO ringing recoveries) and Wikipedia/published range data.",
+    "annual_cycle_summary": {
+      "time_in_africa_months": "3 to 3.5",
+      "time_breeding_uk_months": "3 to 3.5",
+      "time_on_wing_migration_months": "5",
+      "total_annual_distance_km": 22000
+    },
+    "wintering_grounds": {
+      "region": "Congo Basin and sub-equatorial Africa",
+      "countries": ["Democratic Republic of Congo", "Republic of Congo", "Angola", "Zambia"],
+      "months": ["November", "December", "January", "February"],
+      "lat": -3,
+      "lon": 23
+    },
+    "spring_route_northward": [
+      {
+        "stage": 1,
+        "name": "Congo Basin wintering grounds",
+        "lat": -3,
+        "lon": 23,
+        "approx_timing": "November–January",
+        "description": "Primary wintering area; Congo region confirmed by geolocator studies of Swedish-breeding swifts (analogous to UK population)"
+      },
+      {
+        "stage": 2,
+        "name": "West Africa staging",
+        "lat": 5,
+        "lon": 2,
+        "approx_timing": "February–March",
+        "description": "Northward movement along Gulf of Guinea coast; birds follow the Atlantic coast to avoid Sahara crossing"
+      },
+      {
+        "stage": 3,
+        "name": "Sahel / Senegal",
+        "lat": 14,
+        "lon": -14,
+        "approx_timing": "March",
+        "description": "Pre-Saharan staging zone; swifts track insect-rich humid savanna belt"
+      },
+      {
+        "stage": 4,
+        "name": "Morocco / NW Africa",
+        "lat": 32,
+        "lon": -6,
+        "approx_timing": "Late March–early April",
+        "description": "Crossing into North Africa; western population avoids Sahara by hugging Atlantic coastline"
+      },
+      {
+        "stage": 5,
+        "name": "Iberian Peninsula",
+        "lat": 39,
+        "lon": -6,
+        "approx_timing": "April",
+        "description": "Spring staging in Spain and Portugal; large northward movements tracked at Pointe de Grave (France) with 6,000–22,000 birds recorded per day in late April/early May"
+      },
+      {
+        "stage": 6,
+        "name": "Bay of Biscay / NW France",
+        "lat": 46,
+        "lon": -1.5,
+        "approx_timing": "Late April",
+        "description": "Final crossing point before UK; observer records 13,000+ swifts moving north up French Atlantic coast in late April"
+      },
+      {
+        "stage": 7,
+        "name": "SW England landfall",
+        "lat": 50.5,
+        "lon": -3.5,
+        "approx_timing": "Late April (23–30 April)",
+        "description": "First UK landfall; vanguard birds typically seen in SW England, Cornwall, Dorset before spreading north"
+      },
+      {
+        "stage": 8,
+        "name": "UK breeding grounds",
+        "lat": 52.5,
+        "lon": -1.5,
+        "approx_timing": "May–August",
+        "description": "Mass arrival and breeding across UK; concentrated in towns and cities where nest sites exist in older buildings"
+      }
+    ],
+    "autumn_route_southward": [
+      {
+        "stage": 1,
+        "name": "UK departure",
+        "lat": 52.5,
+        "lon": -1.5,
+        "approx_timing": "July–August",
+        "description": "Adults depart from mid-July; males first, then females, then juveniles. Most have left by mid-August."
+      },
+      {
+        "stage": 2,
+        "name": "Iberian Peninsula",
+        "lat": 39,
+        "lon": -6,
+        "approx_timing": "August",
+        "description": "Southward passage through Spain and Portugal"
+      },
+      {
+        "stage": 3,
+        "name": "NW Africa",
+        "lat": 32,
+        "lon": -6,
+        "approx_timing": "August–September",
+        "description": "Through Morocco into sub-Saharan Africa"
+      },
+      {
+        "stage": 4,
+        "name": "West Africa",
+        "lat": 10,
+        "lon": -5,
+        "approx_timing": "September–October",
+        "description": "Southward along West African coast"
+      },
+      {
+        "stage": 5,
+        "name": "Congo Basin / wintering grounds",
+        "lat": -3,
+        "lon": 23,
+        "approx_timing": "November onward",
+        "description": "Arrival at wintering grounds in sub-equatorial Africa"
+      }
+    ]
+  },
+
+  "decline_drivers": [
+    {
+      "factor": "Loss of nesting sites",
+      "detail": "Modern building design and refurbishment of old buildings removes cavities under eaves, in roof spaces and walls where swifts traditionally nest"
+    },
+    {
+      "factor": "Insect decline",
+      "detail": "Aerial insects (flies, aphids, beetles) have declined significantly due to pesticide use and habitat loss; swifts are entirely aerial insectivores"
+    },
+    {
+      "factor": "Climate change",
+      "detail": "Mismatch between breeding season timing and peak insect availability; conditions in African wintering grounds (rainfall, NDVI) also affect survival and return timing"
+    },
+    {
+      "factor": "Juvenile survival",
+      "detail": "Low juvenile survival associated with poor summer weather conditions (Finch et al. 2023); cool wet summers reduce insect availability for chick-rearing"
+    }
+  ],
+
+  "data_download_links": {
+    "BBS_species_trends_CSV": "https://jncc.gov.uk/our-work/bbs-official-statistics/",
+    "BTO_BirdFacts_swift": "https://www.bto.org/learn/about-birds/birdfacts/swift",
+    "BTO_BirdTrack": "https://www.birdtrack.net",
+    "Woodland_Trust_NaturesCalendar": "https://naturescalendar.woodlandtrust.org.uk",
+    "GBIF_swift_occurrences": "https://www.gbif.org/species/5228676",
+    "EuroBirdPortal_swift": "https://www.eurobirdportal.org"
+  }
+}
