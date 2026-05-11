@@ -260,7 +260,7 @@ main {
 
 .hero {
   font-family: var(--font-serif);
-  font-size: clamp(26px, 3.6vw, 42px);
+  font-size: clamp(30px, 4.7vw, 65px);
   line-height: 1.18;
   font-weight: 300;
   letter-spacing: -0.012em;
@@ -634,7 +634,7 @@ html[data-page="swifts"][data-theme="light"] {
 
 .project-hero {
   font-family: var(--font-serif);
-  font-size: clamp(26px, 3.6vw, 42px);
+  font-size: clamp(30px, 4.7vw, 65px);
   line-height: 1.18;
   font-weight: 300;
   letter-spacing: -0.012em;
